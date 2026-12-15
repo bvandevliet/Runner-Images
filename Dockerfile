@@ -15,6 +15,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libicu-dev \
     openssh-client \
     patch \
+    rsync \
     sudo \
     unzip \
     wget \
